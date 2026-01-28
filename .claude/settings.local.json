@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx create-next-app:*)",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm)",
+      "Bash(npm:*)",
+      "Bash(node:*)",
+      "Bash(npx --yes create-next-app@latest:*)",
+      "Bash(echo \"npm install exited with code $?\")",
+      "Bash(BASH_ENV= npm install --prefix \"C:\\\\Users\\\\ricar\\\\OneDrive\\\\Documents\\\\stage\\\\Portfolio_R\")",
+      "Bash(\"/c/Program Files/nodejs/npm\" --version)",
+      "Bash(test:*)"
+    ]
+  }
+}

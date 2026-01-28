@@ -1,0 +1,66 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "A propos",
+    "skills": "Competences",
+    "projects": "Projets",
+    "experience": "Experience",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Salut, je suis",
+    "name": "Ricardo",
+    "title": "Developpeur Web Full-Stack",
+    "subtitle": "Je cree des experiences web modernes et performantes",
+    "cta": {
+      "projects": "Voir mes projets",
+      "contact": "Me contacter"
+    }
+  },
+  "about": {
+    "title": "A propos de moi",
+    "description": "Passione par le developpement web, je cree des applications modernes et performantes. J'aime relever des defis techniques et apprendre de nouvelles technologies.",
+    "stats": {
+      "years": "Annees d'experience",
+      "projects": "Projets realises",
+      "technologies": "Technologies maitrisees"
+    }
+  },
+  "skills": {
+    "title": "Mes competences",
+    "subtitle": "Technologies et outils que je maitrise",
+    "categories": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "tools": "Outils",
+      "soft": "Soft Skills"
+    }
+  },
+  "projects": {
+    "title": "Mes projets",
+    "subtitle": "Selection de mes realisations recentes",
+    "viewProject": "Voir le projet",
+    "viewCode": "Voir le code"
+  },
+  "experience": {
+    "title": "Mon parcours",
+    "subtitle": "Experiences professionnelles et formations"
+  },
+  "contact": {
+    "title": "Me contacter",
+    "subtitle": "Une idee de projet ? Discutons-en !",
+    "form": {
+      "name": "Votre nom",
+      "email": "Votre email",
+      "message": "Votre message",
+      "send": "Envoyer",
+      "sending": "Envoi en cours...",
+      "success": "Message envoye avec succes !",
+      "error": "Erreur lors de l'envoi. Reessayez."
+    }
+  },
+  "footer": {
+    "rights": "Tous droits reserves",
+    "madeWith": "Fait avec"
+  }
+}
